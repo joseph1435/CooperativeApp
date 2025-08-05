@@ -1,0 +1,2 @@
+==== Statement for Member ID: 106 ====
+[CONTRIBUTION] Member ID: 106, Amount: 1000000.0, Date: 2025-07-26

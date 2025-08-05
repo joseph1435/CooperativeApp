@@ -1,0 +1,8 @@
+101,Joseph Betty,2025-07-01,4000.0
+102,Ada Chinedu,2025-07-05,3500.0
+103,John Destiny,2025-07-10,1200.0
+104,Grace Micheal,2025-07-15,7500.0
+105,Faith Dominic,2025-07-25,0.0
+106,Moses John,2025-07-26,1000000.0
+107,Yonta I,2025-07-27,3.0E7
+108,Johnson Albert,2025-07-28,4000.0
